@@ -1,0 +1,31 @@
+const builderButton = document.querySelector('.config-list .btn-primary');
+const resultPanel = document.querySelector('.result-panel');
+
+if (builderButton && resultPanel) {
+  builderButton.addEventListener('click', () => {
+    resultPanel.animate([
+      { transform: 'scale(1)', filter: 'blur(0)' },
+      { transform: 'scale(1.012)', filter: 'blur(1px)' },
+      { transform: 'scale(1)', filter: 'blur(0)' }
+    ], {
+      duration: 560,
+      easing: 'ease-out'
+    });
+
+    const specs = ['处理器：R9 7950X', '显卡：RTX 4080 SUPER', '内存：64GB DDR5'];
+    const headline = resultPanel.querySelector('h3');
+    if (headline) {
+      headline.textContent = 'AI 工作站升级版';
+    }
+
+    const specList = resultPanel.querySelector('.spec-summary');
+    if (specList) {
+      const articles = specList.querySelectorAll('article');
+      if (articles.length >= 4) {
+        articles[0].querySelector('.spec-value').textContent = specs[0].split('：')[1];
+        articles[1].querySelector('.spec-value').textContent = specs[1].split('：')[1];
+        articles[2].querySelector('.spec-value').textContent = specs[2].split('：')[1];
+      }
+    }
+  });
+}

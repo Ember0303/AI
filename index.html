@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>极客智造 · 在线配电脑</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container nav-wrapper">
+      <a href="#" class="brand">
+        <span class="brand-icon">◇</span>
+        <span class="brand-text">极客智造</span>
+      </a>
+      <nav class="main-nav">
+        <a href="#builder" class="active">配置中心</a>
+        <a href="#presets">方案库</a>
+        <a href="#guide">选购指南</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="btn btn-ghost btn-small" id="btnShare" title="分享当前配置">🔗 分享配置</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <div class="kicker"><span></span>在线智能配机</div>
+        <h1>选配你的<br>梦想电脑</h1>
+        <p class="hero-text">自由搭配 CPU、显卡、内存等核心硬件，实时查看总价，一键分享配置链接给朋友。</p>
+        <div class="hero-actions">
+          <a href="#builder" class="btn btn-primary btn-large">开始配置</a>
+          <a href="#presets" class="btn btn-ghost btn-large">查看方案</a>
+        </div>
+      </div>
+      <aside class="hero-panel">
+        <div class="panel-glass">
+          <div class="panel-top">
+            <span class="panel-title">🖥️ 实时预览</span>
+            <span class="status-dot" id="buildStatus">待配置</span>
+          </div>
+          <div class="mini-build-specs" id="heroSpecs">
+            <div class="hero-spec-row"><span>CPU</span><span class="hero-spec-val">—</span></div>
+            <div class="hero-spec-row"><span>GPU</span><span class="hero-spec-val">—</span></div>
+            <div class="hero-spec-row"><span>内存</span><span class="hero-spec-val">—</span></div>
+            <div class="hero-spec-row"><span>存储</span><span class="hero-spec-val">—</span></div>
+          </div>
+          <div class="panel-bottom">
+            <div>
+              <span class="small-label">预估总价</span>
+              <span class="price-tag" id="heroPrice">¥0</span>
+            </div>
+            <button class="btn btn-primary btn-small" id="btnHeroShare">📋 复制链接</button>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- Builder -->
+  <section class="builder-section" id="builder">
+    <div class="container">
+      <div class="section-head">
+        <span class="overline">配置中心</span>
+        <h2>选择你的硬件</h2>
+        <p>点击下方组件卡片进行选择，配置将实时更新</p>
+      </div>
+
+      <div class="builder-layout">
+        <!-- Category Sidebar -->
+        <nav class="category-nav" id="categoryNav">
+          <button class="cat-btn active" data-cat="cpu">🧠 CPU</button>
+          <button class="cat-btn" data-cat="gpu">🎮 显卡</button>
+          <button class="cat-btn" data-cat="motherboard">🔧 主板</button>
+          <button class="cat-btn" data-cat="ram">💾 内存</button>
+          <button class="cat-btn" data-cat="storage">💿 硬盘</button>
+          <button class="cat-btn" data-cat="cooler">❄️ 散热</button>
+          <button class="cat-btn" data-cat="psu">⚡ 电源</button>
+          <button class="cat-btn" data-cat="case">🏠 机箱</button>
+        </nav>
+
+        <!-- Part Cards -->
+        <div class="parts-area" id="partsArea">
+          <!-- Dynamically filled -->
+        </div>
+
+        <!-- Build Summary -->
+        <aside class="summary-panel" id="summaryPanel">
+          <div class="summary-head">
+            <h3>🛒 配置清单</h3>
+            <button class="btn btn-ghost btn-small" id="btnClear">清空</button>
+          </div>
+          <div class="summary-list" id="summaryList">
+            <p class="empty-hint">👆 点击左侧硬件卡片开始配置</p>
+          </div>
+          <div class="summary-total">
+            <span>合计</span>
+            <span class="total-price" id="totalPrice">¥0</span>
+          </div>
+          <div class="summary-actions">
+            <button class="btn btn-primary btn-full" id="btnCopyLink">📋 复制分享链接</button>
+            <button class="btn btn-ghost btn-full" id="btnExport">📄 导出配置单</button>
+          </div>
+          <div class="share-toast" id="shareToast">✅ 链接已复制！发送给朋友即可分享配置</div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- Presets -->
+  <section class="presets-section" id="presets">
+    <div class="container">
+      <div class="section-head centered">
+        <span class="overline">方案库</span>
+        <h2>热门配置方案</h2>
+        <p>一键加载预设配置，也可在此基础上自由修改</p>
+      </div>
+      <div class="preset-grid" id="presetGrid">
+        <!-- Dynamically filled -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Guide -->
+  <section class="guide" id="guide">
+    <div class="container guide-layout">
+      <div>
+        <span class="overline">选购指南</span>
+        <h2>怎么配最适合你？</h2>
+        <div class="guide-copy">
+          <p>先明确核心用途：办公上网选 i5 + 核显即可；游戏玩家关注显卡性能；创作者需要大内存 + 多核 CPU + 高速 SSD。</p>
+          <ul class="check-list">
+            <li>预算先定 CPU + 显卡，约占整机 50%-60%</li>
+            <li>内存至少 16GB，创作者建议 32GB 起步</li>
+            <li>NVMe SSD 作为系统盘，体验提升明显</li>
+            <li>电源选 80+ 金牌认证，功率留 20% 冗余</li>
+            <li>散热要和 CPU 功耗匹配，i7/R7 以上建议用水冷</li>
+          </ul>
+        </div>
+      </div>
+      <div class="guide-card">
+        <div class="guide-card-header">
+          <span>💰 预算分配参考</span>
+        </div>
+        <div class="bar-group">
+          <div class="bar-row"><span>CPU</span><div class="bar-track"><div class="bar-fill" style="width:25%"></div></div><span>~25%</span></div>
+          <div class="bar-row"><span>显卡</span><div class="bar-track"><div class="bar-fill" style="width:30%"></div></div><span>~30%</span></div>
+          <div class="bar-row"><span>主板+内存</span><div class="bar-track"><div class="bar-fill" style="width:18%"></div></div><span>~18%</span></div>
+          <div class="bar-row"><span>存储</span><div class="bar-track"><div class="bar-fill" style="width:10%"></div></div><span>~10%</span></div>
+          <div class="bar-row"><span>电源+散热+机箱</span><div class="bar-track"><div class="bar-fill" style="width:17%"></div></div><span>~17%</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-band">
+    <div class="container cta-content">
+      <div>
+        <span class="overline">开始配置</span>
+        <h2>打造你的专属电脑</h2>
+        <p style="color:var(--text-soft);margin-top:8px">选好配置后，点击分享链接发给朋友一起讨论</p>
+      </div>
+      <a href="#builder" class="btn btn-primary btn-large">🎯 去配置</a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="#" class="brand footer-brand">
+          <span class="brand-icon">◇</span>
+          <span class="brand-text">极客智造</span>
+        </a>
+        <p class="footer-copy">在线配机 · 一键分享 · 装机无忧</p>
+      </div>
+      <div>
+        <div class="footer-title">硬件</div>
+        <a href="#builder">CPU</a>
+        <a href="#builder">显卡</a>
+        <a href="#builder">内存/硬盘</a>
+      </div>
+      <div>
+        <div class="footer-title">方案</div>
+        <a href="#presets">入门办公</a>
+        <a href="#presets">中端游戏</a>
+        <a href="#presets">AI工作站</a>
+      </div>
+      <div>
+        <div class="footer-title">关于</div>
+        <span>配件价格仅供参考</span>
+        <span>数据来源：京东/天猫</span>
+        <span>更新于 2026.08</span>
+      </div>
+    </div>
+    <div class="container copy">
+      <span>© 2026 极客智造 · 分享配置给朋友一起讨论装机方案</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>极客智造 · 电脑配置平台</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container nav-wrapper">
+      <a href="#" class="brand">
+        <span class="brand-icon">◇</span>
+        <span class="brand-text">极客智造</span>
+      </a>
+
+      <nav class="main-nav">
+        <a href="#" class="active">首页</a>
+        <a href="#builder">配置中心</a>
+        <a href="#solutions">方案库</a>
+        <a href="#guide">选购指南</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#" class="login-link">登录</a>
+        <a href="#builder" class="btn btn-primary btn-small">开始配置</a>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <div class="kicker">
+          <span></span>
+          智能创作与高性能办公平台
+        </div>
+        <h1>为你的工作流定制高性能电脑</h1>
+        <p class="hero-text">
+          从办公到设计、编程到AI创作，我们为你匹配稳定、高效、可升级的电脑配置方案。
+        </p>
+
+        <div class="hero-actions">
+          <a href="#builder" class="btn btn-primary btn-large">自定义配置</a>
+          <a href="#solutions" class="btn btn-ghost btn-large">热门方案</a>
+        </div>
+
+        <div class="hero-metrics">
+          <article>
+            <span class="metric-value">24h</span>
+            <span class="metric-label">配置响应</span>
+          </article>
+          <article>
+            <span class="metric-value">90%</span>
+            <span class="metric-label">性价比提升</span>
+          </article>
+          <article>
+            <span class="metric-value">4K</span>
+            <span class="metric-label">工作体验</span>
+          </article>
+        </div>
+      </div>
+
+      <aside class="hero-panel">
+        <div class="panel-glass">
+          <div class="panel-top">
+            <span class="panel-title">AI工作站</span>
+            <span class="status-dot">在线</span>
+          </div>
+          <div class="pc-visual">
+            <div class="pc-shadow"></div>
+            <div class="pc-tower">
+              <div class="tower-glow"></div>
+              <div class="tower-top"></div>
+              <div class="tower-lines">
+                <span></span>
+                <span></span>
+                <span></span>
+              </div>
+            </div>
+            <div class="mini-card cpu-card">
+              <span class="mini-title">处理器</span>
+              <span class="mini-value">R7 7800X3D</span>
+            </div>
+            <div class="mini-card gpu-card">
+              <span class="mini-title">显卡</span>
+              <span class="mini-value">RTX 4070 SUPER</span>
+            </div>
+          </div>
+          <div class="panel-bottom">
+            <div>
+              <span class="small-label">推荐功耗</span>
+              <span class="price-tag">￥8999</span>
+            </div>
+            <button class="btn btn-primary btn-small">加入方案</button>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section class="features">
+    <div class="container feature-grid">
+      <article class="feature-card">
+        <span class="icon-wrap">⚡</span>
+        <h3>高性能计算</h3>
+        <p>针对多线程编译、视觉渲染与AI模型推理进行针对性调优。</p>
+      </article>
+      <article class="feature-card highlight">
+        <span class="icon-wrap">◆</span>
+        <h3>智能配置</h3>
+        <p>根据你使用场景自动推荐合适的CPU、显卡、内存和散热方案。</p>
+      </article>
+      <article class="feature-card">
+        <span class="icon-wrap">☰</span>
+        <h3>模块化升级</h3>
+        <p>支持后续扩展内存、固态硬盘、显示器与外设，长期更省心。</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="builder-section" id="builder">
+    <div class="container builder-layout">
+      <div class="section-head">
+        <span class="overline">配置中心</span>
+        <h2>打造你的理想工作站</h2>
+      </div>
+
+      <div class="builder-grid">
+        <aside class="config-panel">
+          <div class="panel-title-row">
+            <h3>硬件配置</h3>
+            <span class="tag">主力台式</span>
+          </div>
+
+          <div class="config-list">
+            <div class="config-item">
+              <label>用途</label>
+              <select>
+                <option>设计创作</option>
+                <option>办公开发</option>
+                <option>AI训练</option>
+                <option>3D渲染</option>
+              </select>
+            </div>
+
+            <div class="config-item">
+              <label>预算</label>
+              <select>
+                <option>6000-8000</option>
+                <option>8000-12000</option>
+                <option>12000-20000</option>
+                <option>20000+</option>
+              </select>
+            </div>
+
+            <div class="config-item">
+              <label>显示器</label>
+              <select>
+                <option>2K 144Hz</option>
+                <option>4K</option>
+                <option>双屏办公</option>
+                <option>专业设计</option>
+              </select>
+            </div>
+
+            <div class="config-item">
+              <label>扩展需求</label>
+              <div class="check-row">
+                <label><input type="checkbox" checked /> 直播录制</label>
+                <label><input type="checkbox" /> 3D建模</label>
+              </div>
+              <div class="check-row">
+                <label><input type="checkbox" /> 轻度AI推理</label>
+                <label><input type="checkbox" /> 影视剪辑</label>
+              </div>
+            </div>
+
+            <button class="btn btn-primary btn-full">生成配置方案</button>
+          </div>
+        </aside>
+
+        <section class="result-panel">
+          <div class="result-head">
+            <div>
+              <span class="overline">推荐方案</span>
+              <h3>创作者工作站</h3>
+            </div>
+            <span class="badge">高性能版</span>
+          </div>
+
+          <div class="spec-summary">
+            <article>
+              <span class="spec-label">处理器</span>
+              <span class="spec-value">AMD Ryzen 7 7800X3D</span>
+            </article>
+            <article>
+              <span class="spec-label">显卡</span>
+              <span class="spec-value">RTX 4070 SUPER 12G</span>
+            </article>
+            <article>
+              <span class="spec-label">内存</span>
+              <span class="spec-value">32GB DDR5 6000</span>
+            </article>
+            <article>
+              <span class="spec-label">存储</span>
+              <span class="spec-value">2TB NVMe SSD</span>
+            </article>
+          </div>
+
+          <div class="comparison">
+            <div>
+              <span class="small-label">总价</span>
+              <span class="price-main">￥8999</span>
+            </div>
+            <div>
+              <span class="small-label">性能指数</span>
+              <span class="score">A+</span>
+            </div>
+            <div>
+              <span class="small-label">升级空间</span>
+              <span class="score">高</span>
+            </div>
+          </div>
+
+          <div class="cta-inline">
+            <button class="btn btn-ghost">查看搭配清单</button>
+            <button class="btn btn-primary">立即下单</button>
+          </div>
+        </section>
+      </div>
+    </div>
+  </section>
+
+  <section class="solutions" id="solutions">
+    <div class="container">
+      <div class="section-head centered">
+        <span class="overline">方案库</span>
+        <h2>不同场景的选购方案</h2>
+      </div>
+
+      <div class="solution-grid">
+        <article class="solution-card">
+          <div class="solution-icon">▥</div>
+          <h3>办公轻办公</h3>
+          <p>适合日常办公、文档处理、视频会议与轻度设计。</p>
+          <span class="price-line">￥4599起</span>
+        </article>
+
+        <article class="solution-card featured-solution">
+          <div class="solution-icon">✦</div>
+          <h3>创作者主力</h3>
+          <p>适合设计、剪辑、摄影与AI工具辅助创作场景。</p>
+          <span class="price-line">￥8999起</span>
+        </article>
+
+        <article class="solution-card">
+          <div class="solution-icon">⌁</div>
+          <h3>工作站增强</h3>
+          <p>适合复杂建模、3D渲染、编译、虚拟机与开发工作。</p>
+          <span class="price-line">￥14999起</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="guide" id="guide">
+    <div class="container guide-layout">
+      <div>
+        <span class="overline">选购指南</span>
+        <h2>什么样的配置最适合你？</h2>
+        <div class="guide-copy">
+          <p>
+            首先明确你的工作重点：日常办公不必追求过高显卡；但如果你经常使用AI绘图、设计软件、剪辑软件、3D建模工具，就需要更强的图形能力和更大容量的内存。
+          </p>
+          <ul class="check-list">
+            <li>预算充足时优先选择更稳定的散热与电源体系</li>
+            <li>内存建议至少 16GB，创作型用户建议 32GB</li>
+            <li>NVMe SSD 可显著改善系统响应速度与工作流流畅度</li>
+          </ul>
+        </div>
+      </div>
+      <div class="guide-card">
+        <div class="guide-card-header">
+          <span>我的配比建议</span>
+          <span class="trend">+32%</span>
+        </div>
+        <div class="bar-group">
+          <div class="bar-row">
+            <span>CPU</span>
+            <div class="bar-track"><div class="bar-fill" style="width:88%"></div></div>
+          </div>
+          <div class="bar-row">
+            <span>GPU</span>
+            <div class="bar-track"><div class="bar-fill" style="width:75%"></div></div>
+          </div>
+          <div class="bar-row">
+            <span>内存</span>
+            <div class="bar-track"><div class="bar-fill" style="width:91%"></div></div>
+          </div>
+          <div class="bar-row">
+            <span>存储</span>
+            <div class="bar-track"><div class="bar-fill" style="width:75%"></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-band">
+    <div class="container cta-content">
+      <div>
+        <span class="overline">快速咨询</span>
+        <h2>预约专业顾问一对一配置</h2>
+      </div>
+      <a href="#" class="btn btn-primary">免费咨询</a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="#" class="brand footer-brand">
+          <span class="brand-icon">◇</span>
+          <span class="brand-text">极客智造</span>
+        </a>
+        <p class="footer-copy">为工作与创作定制更强、更稳、更智能的电脑体验。</p>
+      </div>
+      <div>
+        <div class="footer-title">服务</div>
+        <a href="#">配置咨询</a>
+        <a href="#">硬件升级</a>
+        <a href="#">售后维护</a>
+      </div>
+      <div>
+        <div class="footer-title">方案</div>
+        <a href="#">办公桌面</a>
+        <a href="#">设计工作站</a>
+        <a href="#">AI创作站</a>
+      </div>
+      <div>
+        <div class="footer-title">联系</div>
+        <a href="mailto:service@geekz.com">service@geekz.com</a>
+        <a href="tel:400-888-3699">400-888-3699</a>
+        <span>北京 · 上海 · 深圳</span>
+      </div>
+    </div>
+    <div class="container copy">
+      <span>© 2026 极客智造科技有限公司</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
